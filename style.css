@@ -1,0 +1,21 @@
+/* === Підключаємо локальний шрифт TD Zvonar === */
+@font-face {
+  font-family: 'MyFont';
+  src: url('fonts/TD Zvonar.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* === Застосовуємо локальний шрифт до заголовка === */
+h1 {
+  font-family: 'MyFont', sans-serif;
+  font-size: 36px;
+}
+
+/* === Google-шрифт Pattaya для тексту === */
+.pattaya-regular {
+  font-family: "Pattaya", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+}
